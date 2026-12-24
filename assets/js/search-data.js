@@ -9,36 +9,51 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "projects-assistive-technology-devices",
-          title: 'Assistive Technology Devices',
-          description: "Designed and 3D-printed assistive devices (vegetable slicer, bag closer, iPad holder) under one-handed usability, single-print fabrication, and safety constraints. CAD, rapid prototyping, and iterative user testing.",
+  },{id: "projects-assistive-devices-for-one-handed-use",
+          title: 'Assistive Devices for One-Handed Use',
+          description: "Designed and prototyped three single-print assistive devices with the Illinois Assistive Technology Program. Redesigned loading, retention and release mechanisms so users could set up and operate each device with one hand.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/assistive_tech/";
-            },},{id: "projects-self-actuated-climbing-inspection-robot",
-          title: 'Self-Actuated Climbing Inspection Robot',
-          description: "Designed and built a self-actuated surface inspection robot from scratch — system integration, CAD, embedded control (Arduino), suction-based adhesion, suspension design, and tactile sensing integration. Built test fixtures and iterated hardware to improve repeatability.",
+            },},{id: "projects-mobile-climbing-robot-for-automated-surface-inspection",
+          title: 'Mobile Climbing Robot for Automated Surface Inspection',
+          description: "Developing a climbing robot to extend tactile inspection beyond the reach of a fixed robot arm. Designed the chain drive, suction system and spring suspension in Onshape to carry the GelBelt tactile sensor.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/climbing_robot/";
-            },},{id: "projects-spherical-gelsight-tactile-sensor",
-          title: 'Spherical GelSight Tactile Sensor',
-          description: "Developed a spherical vision-based tactile sensor for omnidirectional robotic surface scanning — sensor fabrication, PCB/electronics integration (ESP32S3), Python/OpenCV reconstruction pipeline. Patent filed; paper submitted to IROS 2026.",
+            },},{id: "projects-foellinger-auditorium-event-and-lobby-staff",
+          title: 'Foellinger Auditorium — Event and Lobby Staff',
+          description: "Operated audiovisual systems and coordinated venue setup and audience access for lectures, exams, and performances with 1,300+ attendees at UIUC.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/foellinger/";
+            },},{id: "projects-gelsphere-omnidirectional-rolling-tactile-sensor",
+          title: 'GelSphere — Omnidirectional Rolling Tactile Sensor',
+          description: "Developed a vision-based tactile sensor for continuous 3D surface reconstruction and normal force estimation. A magnetically suspended base supports battery-powered imaging and Wi-Fi streaming. Mean absolute errors reached 1.07 mm in feature spacing and 0.44 N in normal force.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/gelsight_sensor/";
-            },},{id: "projects-smart-tool-wear-and-breakage-detection-via-servo-load-monitoring",
-          title: 'Smart Tool Wear and Breakage Detection via Servo Load Monitoring',
-          description: "Built an MLP in PyTorch to predict CNC tool flank wear from force, torque, vibration, and acoustic signals at 10 kHz. Designed feature engineering pipeline (88 features, NumPy/SciPy) and evaluated with k-fold cross-validation.",
+            },},{id: "projects-lg-production-engineering-research-institute-mechanical-r-amp-d-intern",
+          title: 'LG Production Engineering Research Institute — Mechanical R&amp;amp;D Intern',
+          description: "Designed and conducted experiments to evaluate force stability and pressure distribution in manufacturing equipment. Follow-up testing isolated the effects of friction and measurement noise. The revised configuration reduced pressure nonuniformity from 30% to 2.45%.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/lg/";
+            },},{id: "projects-cnc-tool-wear-prediction-from-machining-signals",
+          title: 'CNC Tool Wear Prediction from Machining Signals',
+          description: "Developed a PyTorch regression model to estimate cutting tool flank wear from force and torque measurements. Extracted 40 features per window from 10 kHz signals across 67 machining cycles. The model achieved R² = 0.525 on 14 held-out cycles.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/smart_tool_wear/";
-            },},{id: "projects-somansa-ztna-research-and-rag-system-development",
-          title: 'Somansa: ZTNA Research and RAG System Development',
-          description: "Built Python automation tools for web crawling, PDF-to-Markdown and HTML-to-Markdown conversion, and data cleaning for AI ingestion. Developed a RAG pipeline with systematic LLM and embedding model evaluation across multiple configurations.",
+            },},{id: "projects-somansa-research-intern",
+          title: 'Somansa — Research Intern',
+          description: "Built a Python document processing pipeline and a retrieval-augmented question answering system for technical manuals. Compared language models, embedding models and document segmentation strategies against reference answers.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/somansa/";
-            },},{id: "projects-arachnobot-terrain-adaptive-robot",
-          title: 'ArachnoBot — Terrain-Adaptive Robot',
-          description: "Designed and built a terrain-adaptive walking robot with 4-bar linkage mechanism for stable locomotion over uneven surfaces. Rapid prototyping, mechanism design, and public demonstration to 1,000+ visitors. 1st Place, Distinguished Robotics.",
+            },},{id: "projects-arachnobot-four-bar-walking-mechanism",
+          title: 'ArachnoBot — Four-Bar Walking Mechanism',
+          description: "Designed and fabricated a walking robot that converts continuous motor rotation into a repeatable gait through four-bar linkages. Demonstrated to more than 1,000 visitors at UIUC Engineering Open House. Awarded 1st Place in Distinguished Robotics.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/spider_robot/";
+            },},{id: "projects-tesla-optimus-technical-program-manager-intern",
+          title: 'Tesla Optimus — Technical Program Manager Intern',
+          description: "Conducted 56 production trials and led failure investigations with interdisciplinary teams. Built a trial tracking tool that reduced manual actions from 63 to 15 in a ten-record simulation. The team adopted it for routine reviews.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/tesla/";
             },},{
         id: 'social-email',
         title: 'email',
@@ -51,7 +66,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/seoyeon-lee123", "_blank");
+          window.open("https://www.linkedin.com/in/leahsylee", "_blank");
         },
       },{
         id: 'social-github',
@@ -60,30 +75,4 @@ ninja.data = [{
         handler: () => {
           window.open("https://github.com/leahsylee", "_blank");
         },
-      },{
-      id: 'light-theme',
-      title: 'Change theme to light',
-      description: 'Change the theme of the site to Light',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("light");
-      },
-    },
-    {
-      id: 'dark-theme',
-      title: 'Change theme to dark',
-      description: 'Change the theme of the site to Dark',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("dark");
-      },
-    },
-    {
-      id: 'system-theme',
-      title: 'Use system default theme',
-      description: 'Change the theme of the site to System Default',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("system");
-      },
-    },];
+      },];
