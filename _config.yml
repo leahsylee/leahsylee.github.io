@@ -313,6 +313,7 @@ filtered_bibtex_keywords:
     slides,
     supp,
     video,
+    video_poster,
     website,
   ]
 

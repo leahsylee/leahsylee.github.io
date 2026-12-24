@@ -37,8 +37,8 @@
               muted
               loop
               playsinline
-              {% if entry.poster %}
-                poster="{{ entry.poster | prepend: '/assets/img/' | relative_url }}"
+              {% if entry.video_poster %}
+                poster="{{ entry.video_poster | prepend: '/assets/img/' | relative_url }}"
               {% endif %}
             >
               <source src="{{ entry.preview | prepend: '/assets/img/' | relative_url }}" type="video/mp4">
