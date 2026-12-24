@@ -4,27 +4,34 @@ cv:
   email: leahlee2@illinois.edu
   location: Champaign, IL
   image: ""
-  summary: Mechanical Engineering undergraduate at UIUC focused on vehicle systems, mechanical design, controls, and robotics hardware.
+  summary: Mechanical engineering undergraduate at UIUC studying tactile sensing and robot mechanisms, with interests in dexterous manipulation, simulation and design optimization.
 
   social_networks:
     - network: LinkedIn
-      username: seoyeon-lee123
+      username: leahsylee
     - network: GitHub
       username: leahsylee
 
   sections:
     Education:
-      - institution: University of Illinois at Urbana-Champaign
+      - institution: University of Illinois Urbana-Champaign
         location: Champaign, IL
         url: https://mechse.illinois.edu/
         area: Mechanical Engineering
         studyType: BS
         start_date: 2024-08
-        end_date: 2027-12
-        score: "3.91/4.00"
+        end_date: 2028-05
+        score: "3.88/4.00"
         courses: "Design for Manufacturability, Numeric Control of Manufacturing Processes, Thermodynamics, Fluid Dynamics"
         highlights:
-          - "Expected graduation: December 2027"
+          - "Expected graduation: May 2028"
+
+    Publications:
+      - title: "GelSphere: An Omnidirectional Rolling Vision-Based Tactile Sensor for Online 3D Reconstruction and Normal Force Estimation"
+        authors: [Seoyeon Lee, Mohammad Amin Mirzaee, Wenzhen Yuan]
+        journal: IEEE/RSJ IROS 2026
+        url: https://arxiv.org/abs/2603.14104
+        summary: "Best Paper Award Finalist, Robot Mechanisms and Design. Equal contribution by the first two authors."
 
     Experience:
       - company: Novel Mobile Robots Lab, University of Illinois
@@ -32,62 +39,86 @@ cv:
         location: Champaign, IL
         start_date: 2025-08
         end_date: present
-        summary: "Advised by Prof. Justin Yim"
+        summary: Advised by Prof. Justin Yim
         highlights:
-          - Design and build self-actuated surface inspection robot using vision-based tactile sensing
-          - Build test rig and system model to size actuators and validate control performance
-          - Create CAD models and rapid prototypes to achieve stable contact and manufacturable geometry
-          - Develop closed-loop contact module using force/pressure feedback for tracking on flat, curved, and inverted surfaces
+          - Developed a mobile climbing robot for automated surface inspection on walls and ceilings
+          - Designed the full robot assembly in Onshape, integrating the drive, suction system, suspension and tactile sensor
+          - Calculated design specifications including suspension spring constant and minimum thickness under bending loads
+          - Doubled shear resistance with active suction and verified tactile imaging on curved and inverted surfaces
 
       - company: RoboTouch Lab, University of Illinois
         position: Undergraduate Researcher
         location: Champaign, IL
         start_date: 2025-02
         end_date: present
-        summary: "Advised by Prof. Wenzhen Yuan"
+        summary: Advised by Prof. Wenzhen Yuan. GelSphere project completed in September 2026.
         highlights:
-          - Develop new vision-based tactile sensor for large-area robotic surface scanning
-          - Fabricate hardware using ESP32S3 and custom PCB, with multi-part molds for repeatable casting
-          - Build image processing pipeline in Python using OpenCV and photometric stereo to reconstruct surface depth
-          - Conference paper submitted to IROS
+          - Developed an omnidirectional rolling tactile sensor for 3D surface reconstruction and normal force estimation
+          - Designed a magnetically suspended base with an onboard battery, camera and electronics for Wi-Fi image streaming
+          - Fabricated a 65.3 mm spherical sensing pad by casting silicone hemispheres in 3D-printed molds
+          - Achieved mean absolute errors of 1.07 mm in feature spacing and 0.44 N in normal force with a specular coating
 
-      - company: Somansa
-        position: Network Engine Team Researcher Intern
-        location: Seoul, South Korea
-        start_date: 2025-06
-        end_date: 2025-08
+      - company: Tesla Optimus
+        position: Technical Program Manager Intern
+        start_date: 2026-08
+        end_date: 2026-12
         highlights:
-          - Built RAG system for ZTNA documentation using LLMs, embedding models, and chunked retrieval
-          - Evaluated model performance using prompt-based tests and recorded accuracy comparisons
-          - Developed Python scripts to crawl technical websites and convert PDF/HTML documents into training data
+          - Conducted 56 production trials and led failure investigations for robotic hardware design revisions
+          - Sequenced interdependent hardware changes to prevent incompatible revisions during assembly
+          - Traced test failures to individual builds and coordinated corrective actions with interdisciplinary teams
+          - Automated trial tracking and reduced manual review steps by 76% (63 to 15) in a 10-record simulation
+
+      - company: LG Production Engineering Research Institute
+        position: Mechanical R&D Intern
+        start_date: 2026-06
+        end_date: 2026-08
+        highlights:
+          - Evaluated manufacturing equipment through controlled tests of force stability and pressure uniformity
+          - Isolated friction from sensor noise and implemented changes that reduced pressure nonuniformity from 30% to 2.45%
+          - Specified datums and geometric tolerances for production drawings based on assembly interfaces
 
       - company: Foellinger Auditorium
         position: Event and Lobby Staff
         location: Champaign, IL
         start_date: 2025-02
-        end_date: present
+        end_date: 2026-05
         highlights:
-          - Operate audio-visual systems and manage venue layout for lectures, exams, and performances with 1,300+ attendees
+          - Operated audiovisual systems and managed venue layouts for lectures, exams, and performances with 1,300+ attendees
+
+      - company: Somansa
+        position: Research Intern
+        location: Seoul, South Korea
+        start_date: 2025-06
+        end_date: 2025-08
+        highlights:
+          - Built a Python retrieval-augmented generation system for technical documentation
+          - Benchmarked language models, embeddings and text segmentation strategies against reference answers
 
     Volunteer:
-      - company: Engineering Council, Undergraduate Research in Scientific Advancement
+      - company: Engineering Council, Undergraduate Research in Scientific Advancement (URSA)
         position: "Vice President (2026), Secretary (2025)"
         location: Champaign, IL
         start_date: 2025-08
-        end_date: present
+        end_date: 2026-05
         highlights:
-          - Lead weekly committee meetings and manage logistics, including room reservations, scheduling, and internal documentation
-          - Manage Canvas course site and coordinate directly with faculty and graduate mentors to support participant progress
-          - Compile research posters, summaries, and photos to produce semester-end archive book for program documentation
+          - Chaired committee meetings and led weekly check-ins to track research milestones and deadlines
+          - Planned events and coordinated schedules and communications among students, faculty and graduate mentors
 
     Projects:
+      - name: Predicting CNC Tool Wear from Sensor Data
+        start_date: 2026-01
+        end_date: 2026-05
+        highlights:
+          - Trained a PyTorch neural network to estimate CNC tool flank wear from cutting force and torque
+          - Extracted 40 time- and frequency-domain features per window from 10 kHz signals across 67 machining cycles
+          - Achieved R² = 0.525 on 280 test windows from 14 machining cycles excluded from training
+
       - name: "ArachnoBot: ASME 1st Place, Distinguished Robotics (200+ exhibits)"
         start_date: 2025-01
         end_date: 2025-05
         highlights:
-          - Designed and built terrain-adaptive robot for University of Illinois Engineering Open House
-          - Implemented 4-bar linkage mechanism to achieve stable movement across varied surfaces
-          - Presented project to 1,000+ visitors, explaining design and demonstrating robot operation
+          - Designed and fabricated a walking robot for uneven terrain using four-bar leg linkages
+          - Demonstrated the walking mechanism to over 1,000 visitors at Engineering Open House
 
       - name: Assistive Technology Development Project
         start_date: 2024-08
@@ -101,17 +132,17 @@ cv:
       - name: CAD and 3D Modeling
         level: Proficient
         icon: fa-solid fa-drafting-compass
-        keywords: "Fusion 360, AutoCAD, OnShape, NX, SolidWorks, Creo"
+        keywords: "Fusion 360, AutoCAD, Onshape, NX, SolidWorks, Creo"
 
       - name: Manufacturing and Prototyping
         level: Proficient
         icon: fa-solid fa-industry
-        keywords: "3D Printing (FDM/SLA), Carbon Fiber Layup, Soldering, Injection Molding, Laser Cutting, Manual Milling, CNC Mill, PCB Fabrication, Rapid Prototyping"
+        keywords: "3D Printing (FDM/SLA), Carbon Fiber Layup, Soldering, Injection Molding, Laser Cutting, Manual Milling, CNC Mill, Rapid Prototyping"
 
       - name: Programming
         level: Proficient
         icon: fa-solid fa-code
-        keywords: "Python, Java, MATLAB, Simulink, Embedded Systems"
+        keywords: "Python, PyTorch, OpenCV, MATLAB, Simulink, NVIDIA Isaac Sim, Arduino, Raspberry Pi"
 
     Languages:
       - name: English

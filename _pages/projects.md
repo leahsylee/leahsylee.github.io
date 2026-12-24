@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Projects
+title: Experience
 permalink: /projects/
 nav: false
 horizontal: true
@@ -9,7 +9,7 @@ horizontal: true
 <!-- pages/projects.md -->
 <div class="projects">
 
-{% assign sorted_projects = site.projects | sort: "start_date" | reverse %}
+{% assign sorted_projects = site.projects | sort: "start_date" | sort: "end_date" | reverse %}
 
 {% if page.horizontal %}
 

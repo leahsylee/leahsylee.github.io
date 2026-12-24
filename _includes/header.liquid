@@ -1,6 +1,10 @@
 <header>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav
+    id="navbar"
+    class="navbar navbar-light {% if page.permalink == '/' %}navbar-expand{% else %}navbar-expand-sm{% endif %} {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}"
+    role="navigation"
+  >
     <div class="container">
       {% if page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
@@ -125,6 +129,9 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+          <li class="nav-item">
+            <a class="nav-link" href="{{ '/assets/pdf/LeahLee_Resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Resume</a>
+          </li>
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">

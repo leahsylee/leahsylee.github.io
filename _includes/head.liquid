@@ -90,6 +90,13 @@
   <script>
     initTheme();
   </script>
+{% else %}
+  <meta name="color-scheme" content="light">
+  <script>
+    function determineComputedTheme() {
+      return 'light';
+    }
+  </script>
 {% endif %}
 
 {% if page.map %}

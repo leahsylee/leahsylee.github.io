@@ -1,6 +1,6 @@
-{% assign sorted_projects = site.projects | sort: 'start_date' | reverse %}
+{% assign sorted_projects = site.projects | sort: 'start_date' | sort: 'end_date' | reverse %}
 
-<div class="publications">
+<div class="publications experience-list">
   <ol class="bibliography">
     {% for project in sorted_projects %}
       <li>
@@ -10,17 +10,35 @@
               {% assign img_path = project.img %}
               {% assign img_ext = img_path | split: '.' | last | downcase %}
               {% if img_ext == 'mp4' or img_ext == 'webm' %}
-                <video autoplay loop muted playsinline style="width: 100%; border-radius: 6px;">
+                <video
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  {% if project.poster %}
+                    poster="{{ project.poster | relative_url }}"
+                  {% endif %}
+                  style="width: 100%; border-radius: 6px;"
+                >
                   <source src="{{ img_path | relative_url }}" type="video/{{ img_ext }}">
                 </video>
               {% else %}
-                <img src="{{ img_path | relative_url }}" alt="{{ project.title }}" style="width: 100%; border-radius: 6px;">
+                {% if project.redirect %}<a href="{{ project.redirect }}">{% endif %}
+                <img
+                  {% if project.thumbnail_class %}
+                    class="{{ project.thumbnail_class }}"
+                  {% endif %}
+                  src="{{ img_path | relative_url }}"
+                  alt="{{ project.title }}"
+                  style="width: 100%; border-radius: 6px;"
+                >
+                {% if project.redirect %}</a>{% endif %}
               {% endif %}
             </div>
           {% endif %}
           <div id="{{ project.title | slugify }}" class="{% if project.img %}col-sm-7{% else %}col-sm-9{% endif %}">
             <div class="title">
-              <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+              <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">{{ project.title }}</a>
             </div>
             <div class="author">{{ project.description }}</div>
           </div>

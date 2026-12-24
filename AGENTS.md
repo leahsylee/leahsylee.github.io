@@ -12,6 +12,10 @@ A simple, clean, and responsive Jekyll theme for academics.
 - **Customization & theming?** → [CUSTOMIZE.md](CUSTOMIZE.md)
 - **Quick 5-min start?** → [QUICKSTART.md](QUICKSTART.md)
 
+## Visual review after every website edit
+
+Render the updated portfolio and inspect screenshots at desktop, tablet, and phone widths before reporting completion. Check the portrait and introduction together, subtitle spacing, line breaks, thumbnail crops, and figure labels. Open changed experience entries in side view and full screen. After any corrections, render and inspect the affected views again. State any limits on visual testing. Use Matplotlib for quantitative figures and keep the source script with the site.
+
 ## Essential Commands
 
 ### Local Development (Docker)

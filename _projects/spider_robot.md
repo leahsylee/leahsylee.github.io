@@ -1,26 +1,25 @@
 ---
 layout: page
-title: "ArachnoBot — Terrain-Adaptive Robot"
-description: "Designed and built a terrain-adaptive walking robot with <b>4-bar linkage mechanism</b> for stable locomotion over uneven surfaces. <b>Rapid prototyping</b>, mechanism design, and public demonstration to 1,000+ visitors. 1st Place, Distinguished Robotics."
+title: "ArachnoBot — Four-Bar Walking Mechanism"
+description: "Designed and fabricated a walking robot that converts continuous motor rotation into a repeatable gait through <b>four-bar linkages</b>. Demonstrated to more than 1,000 visitors at UIUC Engineering Open House. Awarded <b>1st Place in Distinguished Robotics</b>."
 img: assets/img/Archnobot.png
 importance: 3
 category: engineering
 date_range: "Jan 2025 – May 2025"
 start_date: 2025-01-01
+end_date: "2025-05"
 ---
 
-## Background
+## Mechanical design
 
-ArachnoBot is a terrain-adaptive walking robot built for the University of Illinois Engineering Open House, an annual event where student teams demonstrate engineering projects to the public.
+ArachnoBot was developed for the ASME exhibit at the University of Illinois Engineering Open House. The design objective was to traverse uneven terrain with a single motor and a mechanically coordinated gait.
 
-The objective was to design a robot that could walk reliably over uneven surfaces.
+Each leg uses a four-bar linkage to convert continuous rotation into an approximately oval foot trajectory. During the stance phase, the foot moves backward relative to the chassis and propels the robot forward. During the return phase, the linkage lifts the foot to clear the terrain.
 
-## Mechanism Design
+The link lengths and pivot locations determine stride length and ground clearance. This approach simplifies actuation but fixes the gait once the mechanism is fabricated.
 
-The leg mechanism uses a 4-bar linkage, which converts rotary input into a walking gait. Each leg traces an oval path that lifts over obstacles and plants on the ground. The geometry of the linkage defines the gait, so the motion is stable without joint-level control or sensors.
+{% include figure.liquid loading="lazy" path="/assets/img/Archnobot.png" class="d-block mx-auto img-fluid" max-width="min(100%, 360px)" sizes="(max-width: 400px) 90vw, 360px" alt="ArachnoBot walking robot and linkage assembly" %}
 
-A single motor drives the linkage. The tradeoff of this approach is that the gait is fixed — stride length and height cannot be adjusted during operation. For a demonstration robot on uneven terrain, reliability was prioritized over adaptability.
+## Demonstration and recognition
 
-## Result
-
-ArachnoBot was demonstrated at Engineering Open House to over 1,000 visitors. The project received **1st Place** in Distinguished Robotics at ASME, among 200+ exhibits.
+The team demonstrated ArachnoBot to **more than 1,000 visitors** and explained the relationship between linkage geometry and foot motion. The robot received **1st Place in Distinguished Robotics** at an event featuring more than 200 exhibits.

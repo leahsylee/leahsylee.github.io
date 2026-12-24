@@ -31,7 +31,16 @@
         {% else %}
           {% assign preview_ext = entry.preview | split: '.' | last | downcase %}
           {% if preview_ext == 'mp4' %}
-            <video class="preview z-depth-1 rounded" autoplay muted loop playsinline>
+            <video
+              class="preview z-depth-1 rounded"
+              autoplay
+              muted
+              loop
+              playsinline
+              {% if entry.poster %}
+                poster="{{ entry.poster | prepend: '/assets/img/' | relative_url }}"
+              {% endif %}
+            >
               <source src="{{ entry.preview | prepend: '/assets/img/' | relative_url }}" type="video/mp4">
             </video>
           {% else %}

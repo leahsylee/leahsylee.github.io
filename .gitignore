@@ -13,5 +13,6 @@ assets/rendercv/rendercv_output/*.typ
 Gemfile.lock
 node_modules/
 vendor
-assets/Experience/Climbing Bot Design Specifications.pdf
-assets/Experience/Smart Tool Wear and Breakage Detection via Servo Load Monitoring ProjectNotes.pdf
+
+# Local research notes and source documents are never site assets.
+assets/Experience/

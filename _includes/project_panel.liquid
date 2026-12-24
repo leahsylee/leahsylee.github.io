@@ -1,0 +1,21 @@
+{% for project in site.projects %}
+  {% if project.redirect %}{% continue %}{% endif %}
+  <template data-project-url="{{ project.url | relative_url }}">
+    <div class="post">
+      <header class="post-header">
+        <h1 class="post-title" id="project-panel-title">{{ project.title | escape }}</h1>
+        <p class="post-description">{{ project.date_range }}</p>
+      </header>
+      <article>{{ project.content }}</article>
+    </div>
+  </template>
+{% endfor %}
+
+<dialog id="project-panel" aria-labelledby="project-panel-title">
+  <div class="project-panel-actions">
+    <button type="button" data-expand><i class="fa-solid fa-expand" aria-hidden="true"></i> <span>Full screen</span></button>
+    <button type="button" data-close aria-label="Close experience" autofocus>&times;</button>
+  </div>
+  <div class="project-panel-content" tabindex="0"></div>
+</dialog>
+<script defer src="{{ '/assets/js/project-panel.js' | relative_url }}"></script>

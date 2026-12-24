@@ -47,6 +47,10 @@
       {% endif %}
     </div>
 
+    {% if page.show_projects or page.permalink == '/projects/' %}
+      {% include project_panel.liquid %}
+    {% endif %}
+
     <!-- Footer -->
     {% include footer.liquid %}
 
