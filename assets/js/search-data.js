@@ -16,7 +16,7 @@ ninja.data = [{
               window.location.href = "/projects/assistive_tech/";
             },},{id: "projects-mobile-climbing-robot-for-automated-surface-inspection",
           title: 'Mobile Climbing Robot for Automated Surface Inspection',
-          description: "Developing a climbing robot to extend tactile inspection beyond the reach of a fixed robot arm. Designed the vacuum valves, guide rails, compression-spring suspension and drive sprockets in Onshape.",
+          description: "Developing a climbing robot to extend tactile inspection beyond the reach of a fixed robot arm. Vacuum valves and guide rails keep the suction cups sealed, while a compression-spring suspension holds the sensor against the surface.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/climbing_robot/";
             },},{id: "projects-foellinger-auditorium-event-and-lobby-staff",
