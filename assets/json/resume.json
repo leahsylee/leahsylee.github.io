@@ -28,9 +28,9 @@
       "summary": "Advised by Prof. Justin Yim",
       "highlights": [
         "Developed a mobile climbing robot for automated surface inspection on walls and ceilings",
-        "Designed magnetic vacuum valves, compression-spring suspension, drive sprockets and electronics mounts in Onshape",
-        "Sized suspension springs and minimum part thickness with hand calculations of load and bending stress",
-        "Fabricated and tested the full prototype, tracing suction leaks on vertical surfaces to drive chain deformation"
+        "Designed the full robot assembly in Onshape, integrating the drive, suction system, suspension and tactile sensor",
+        "Calculated design specifications including suspension spring constant and minimum thickness under bending loads",
+        "Doubled shear resistance with active suction and verified tactile imaging on curved and inverted surfaces"
       ]
     },
     {
