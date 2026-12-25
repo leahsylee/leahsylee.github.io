@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Mobile Climbing Robot for Automated Surface Inspection"
-description: "Developing a climbing robot to extend tactile inspection beyond the reach of a fixed robot arm. Designed the vacuum valves, guide rails, compression-spring suspension and drive sprockets in Onshape."
+description: "Developing a climbing robot to extend tactile inspection beyond the reach of a fixed robot arm. Vacuum valves and guide rails keep the suction cups sealed, while a compression-spring suspension holds the sensor against the surface."
 img: assets/img/climbing_bot_normal_testing.jpg
 importance: 1
 category: research
@@ -29,13 +29,13 @@ reports:
 
 ## Drive and suspension
 
-A fixed robot arm limits how far GelBelt can scan in one pass. The mobile platform carries the sensor on a compression-spring suspension while two chains move suction cups along the surface. I designed the suspension and the drive sprockets, which run on two bearings each to resist bending from chain tension.
+A fixed robot arm limits how far GelBelt can scan in one pass. The mobile platform carries the sensor on a compression-spring suspension while two chains move suction cups along the surface. The suspension keeps the sensor in even contact, and the drive sprockets run on two bearings each to resist bending from chain tension.
 
-I also designed the magnetic valves. They apply vacuum as each cup makes contact and release it before the cup lifts off, with no wiring on the moving chain.
+Magnetic valves apply vacuum as each cup makes contact and release it before the cup lifts off, with no wiring on the moving chain.
 
 ## Guide rail design
 
-On vertical surfaces, the robot's weight deformed the chain, so incoming cups sealed poorly and leaked. I added guide rails along the cup path to hold the valves in line. I shaped the rail to match the speed of each incoming cup to the cups already attached, so its lip does not fold on contact.
+On vertical surfaces, the robot's weight deformed the chain, so incoming cups sealed poorly and leaked. Guide rails along the cup path hold the valves in line. The rail is shaped to match the speed of each incoming cup to the cups already attached, so its lip does not fold on contact.
 
 <div class="row justify-content-center align-items-center">
   <div class="col-8 col-md-3">
@@ -47,4 +47,4 @@ On vertical surfaces, the robot's weight deformed the chain, so incoming cups se
 </div>
 <div class="caption">(A) Chain deformation on a vertical surface. (B) Valve and guide rail design, showing the tilt found in testing.</div>
 
-Full-system tests showed the valves tilting where they had no upper support, so I redesigned them and added an upper rail. My teammates tested and refined the rails and valves in Fall 2026.
+Full-system tests showed the valves tilting where they had no upper support, so the redesigned valves run between an upper and a lower rail.
